@@ -1,0 +1,443 @@
+:root{
+    --bg:#0b1220;
+    --card:#111a2e;
+    --muted:#8b96b3;
+    --text:#e8eefc;
+    --border:rgba(255,255,255,.12);
+    --accent:#3b82f6;
+    --accent2:#22c55e;
+    --shadow: 0 14px 48px rgba(0,0,0,.35);
+    --radius:18px;
+  }
+  
+  *{ box-sizing:border-box; }
+  
+  body{
+    margin:0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background:
+      radial-gradient(900px 500px at 20% -10%, rgba(59,130,246,.26), transparent),
+      radial-gradient(900px 500px at 90% 10%, rgba(34,197,94,.16), transparent),
+      var(--bg);
+    color:var(--text);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    padding:16px;
+  }
+  
+  .app{
+    width:100%;
+    max-width:440px; /* “tela” de celular */
+  }
+  
+  .top{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin:6px 0 14px;
+  }
+  
+  .title{
+    margin:0;
+    font-size:18px;
+    font-weight:800;
+    letter-spacing:.2px;
+  }
+  
+  .badge{
+    font-size:12px;
+    padding:7px 10px;
+    border-radius:999px;
+    background:rgba(59,130,246,.16);
+    border:1px solid rgba(59,130,246,.35);
+    color:rgba(255,255,255,.9);
+  }
+  
+  .card{
+    background:rgba(17,26,46,.92);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:14px;
+    margin-bottom:12px;
+  }
+  
+  .grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:10px;
+  }
+  
+  .group{ margin-bottom:10px; }
+  
+  label{
+    display:block;
+    font-size:12px;
+    color:var(--muted);
+    margin-bottom:5px;
+  }
+  
+  input, select{
+    width:100%;
+    padding:12px;
+    border-radius:14px;
+    border:1px solid var(--border);
+    background:#0c1426;
+    color:var(--text);
+    font-size:14px;
+  }
+  
+  input:focus, select:focus{
+    outline:none;
+    border-color:rgba(59,130,246,.85);
+  }
+  
+  .btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:16px;
+    background:linear-gradient(135deg, var(--accent), var(--accent2));
+    color:#fff;
+    font-weight:800;
+    font-size:15px;
+    cursor:pointer;
+  }
+  
+  .btn.secondary{
+    background:transparent;
+    border:1px solid var(--border);
+    color:var(--text);
+  }
+  
+  .btn:active{ transform:scale(.99); }
+  
+  .bigbtn{
+    text-align:left;
+    padding:16px;
+    border-radius:18px;
+    background:rgba(255,255,255,.04);
+    border:1px solid var(--border);
+    cursor:pointer;
+  }
+  .bigbtn .h{
+    font-weight:900;
+    margin-bottom:4px;
+  }
+  .bigbtn .p{
+    font-size:12px;
+    color:var(--muted);
+  }
+  
+  .resultado{
+    white-space:pre-line;
+    font-size:14px;
+    line-height:1.55;
+    color:rgba(255,255,255,.92);
+  }
+  
+  .footer{
+    text-align:center;
+    font-size:12px;
+    color:var(--muted);
+    margin-top:8px;
+  }
+
+  /* ===== Tela Disjuntor do Padrão (mobile first) ===== */
+
+.page {
+  padding: 14px;
+  max-width: 720px;
+  margin: auto;
+}
+
+.card {
+  padding: 14px;
+  border-radius: 18px;
+}
+
+.card-title {
+  font-size: 15px;
+  margin: 10px 0 8px;
+}
+
+.sep {
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  margin: 12px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+/* Campos */
+
+.field span {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.field input,
+.field select {
+  padding: 10px;
+  border-radius: 14px;
+  font-size: 14px;
+}
+
+/* Botões */
+
+.actions {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn {
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 16px;
+}
+
+/* Resultado */
+
+.result {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.result .big {
+  font-size: 36px;
+  margin: 6px 0;
+}
+
+.result.ok {
+  border: 1px solid rgba(0,255,140,0.4);
+  background: rgba(0,255,140,0.07);
+}
+
+.result.bad {
+  border: 1px solid rgba(255,80,80,0.4);
+  background: rgba(255,80,80,0.07);
+}
+
+.note {
+  margin-top: 6px;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* Rodapé explicativo */
+
+.hint {
+  margin-top: 12px;
+  font-size: 12px;
+  opacity: 0.7;
+  text-align: center;
+}
+/* ===== Tela Disjuntor do Padrão (mobile first) ===== */
+
+.page {
+  padding: 14px;
+  max-width: 720px;
+  margin: auto;
+}
+
+.card {
+  padding: 14px;
+  border-radius: 18px;
+}
+
+.card-title {
+  font-size: 15px;
+  margin: 10px 0 8px;
+}
+
+.sep {
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  margin: 12px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+/* Campos */
+
+.field span {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.field input,
+.field select {
+  padding: 10px;
+  border-radius: 14px;
+  font-size: 14px;
+}
+
+/* Botões */
+
+.actions {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn {
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 16px;
+}
+
+/* Resultado */
+
+.result {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.result .big {
+  font-size: 36px;
+  margin: 6px 0;
+}
+
+.result.ok {
+  border: 1px solid rgba(0,255,140,0.4);
+  background: rgba(0,255,140,0.07);
+}
+
+.result.bad {
+  border: 1px solid rgba(255,80,80,0.4);
+  background: rgba(255,80,80,0.07);
+}
+
+.note {
+  margin-top: 6px;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* Rodapé explicativo */
+
+.hint {
+  margin-top: 12px;
+  font-size: 12px;
+  opacity: 0.7;
+  text-align: center;
+}
+/* ===== Tela Disjuntor do Padrão (mobile first) ===== */
+
+.page {
+  padding: 14px;
+  max-width: 720px;
+  margin: auto;
+}
+
+.card {
+  padding: 14px;
+  border-radius: 18px;
+}
+
+.card-title {
+  font-size: 15px;
+  margin: 10px 0 8px;
+}
+
+.sep {
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  margin: 12px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+/* Campos */
+
+.field span {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.field input,
+.field select {
+  padding: 10px;
+  border-radius: 14px;
+  font-size: 14px;
+}
+
+/* Botões */
+
+.actions {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn {
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 16px;
+}
+
+/* Resultado */
+
+.result {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.result .big {
+  font-size: 36px;
+  margin: 6px 0;
+}
+
+.result.ok {
+  border: 1px solid rgba(0,255,140,0.4);
+  background: rgba(0,255,140,0.07);
+}
+
+.result.bad {
+  border: 1px solid rgba(255,80,80,0.4);
+  background: rgba(255,80,80,0.07);
+}
+
+.note {
+  margin-top: 6px;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* Rodapé explicativo */
+
+.hint {
+  margin-top: 12px;
+  font-size: 12px;
+  opacity: 0.7;
+  text-align: center;
+}
+
+  

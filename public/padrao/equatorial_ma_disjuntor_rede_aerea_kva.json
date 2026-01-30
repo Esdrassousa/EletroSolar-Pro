@@ -1,0 +1,15 @@
+{
+  "fonte": "Equatorial MA — 'Tabela dimensionamento EquatorialNOVO.pdf' (é nota técnica; não há tabela kVA→disjuntor por fase no texto extraído)",
+  "monofasica": {
+    "descricao": "",
+    "dados": []
+  },
+  "bifasica": {
+    "descricao": "",
+    "dados": []
+  },
+  "trifasica": {
+    "descricao": "",
+    "dados": []
+  }
+}

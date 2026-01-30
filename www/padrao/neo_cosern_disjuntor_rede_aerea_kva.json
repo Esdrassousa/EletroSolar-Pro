@@ -1,0 +1,79 @@
+
+{
+  "meta": {
+    "concessionaria": "Neoenergia Cosern",
+    "documento": "CNC-OMBR-MAT-18-0124-EDCE",
+    "tabela": "Tabela 1 (rede aérea) – Potência disponibilizada (kVA) x disjuntor",
+    "observacao": "Valores de kVA são os da coluna 'Potência Disponibilizada' da Tabela 1. Regra recomendada: escolher o menor disjuntor cuja kVA seja >= kVA informada."
+  },
+  "unidade": "kVA",
+  "opcoes": {
+    "monofasica": [
+      {
+        "disjuntor_a": 40,
+        "kva": 10
+      },
+      {
+        "disjuntor_a": 63,
+        "kva": 15
+      }
+      
+    ],
+    "bifasica": [
+      {
+        "disjuntor_a": 20,
+        "kva": 8.8
+      },
+      {
+        "disjuntor_a": 25,
+        "kva": 11.0
+      },
+      {
+        "disjuntor_a": 32,
+        "kva": 14.08
+      },
+      {
+        "disjuntor_a": 40,
+        "kva": 17.6
+      },
+      {
+        "disjuntor_a": 50,
+        "kva": 22.0
+      },
+      {
+        "disjuntor_a": 63,
+        "kva": 27.72
+      }
+    ],
+    "trifasica": [
+      {
+        "disjuntor_a": 32,
+        "kva": 21
+      },
+      {
+        "disjuntor_a": 40,
+        "kva": 26
+      },
+      {
+        "disjuntor_a": 50,
+        "kva": 33
+      },
+      {
+        "disjuntor_a": 63,
+        "kva": 40
+      },
+      {
+        "disjuntor_a": 80,
+        "kva": 52
+      },
+      {
+        "disjuntor_a": 100,
+        "kva": 66
+      },
+      {
+        "disjuntor_a": 125,
+        "kva": 75
+      }
+    ]
+  }
+}

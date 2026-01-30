@@ -1,0 +1,15 @@
+{
+  "fonte": "Neoenergia Coelba — 'DIS-NOR-030 ... COELBA ...' (tabelas encontradas são por categoria/demanda; não há tabela explícita kVA→disjuntor por fase no texto extraído)",
+  "monofasica": {
+    "descricao": "",
+    "dados": []
+  },
+  "bifasica": {
+    "descricao": "",
+    "dados": []
+  },
+  "trifasica": {
+    "descricao": "",
+    "dados": []
+  }
+}

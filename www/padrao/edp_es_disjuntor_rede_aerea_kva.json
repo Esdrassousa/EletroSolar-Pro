@@ -1,0 +1,15 @@
+{
+  "fonte": "EDP ES — 'PT.DT.PDN.00061_V12.pdf' (não processado/sem tabela kVA→disjuntor por fase identificada ainda)",
+  "monofasica": {
+    "descricao": "",
+    "dados": []
+  },
+  "bifasica": {
+    "descricao": "",
+    "dados": []
+  },
+  "trifasica": {
+    "descricao": "",
+    "dados": []
+  }
+}

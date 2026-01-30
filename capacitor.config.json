@@ -1,0 +1,6 @@
+{
+  "appId": "com.appcabos.engenharia",
+  "appName": "Engenharia Solar",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "concessionaria": "Enel Distribuição Ceará",
+    "documento": "CNC-OMBR-MAT-18-0124-EDCE",
+    "tabela": "Tabela 1 (rede aérea) – Potência disponibilizada (kVA) x disjuntor",
+    "observacao": "Valores de kVA são os da coluna 'Potência Disponibilizada' da Tabela 1. Regra recomendada: escolher o menor disjuntor cuja kVA seja >= kVA informada."
+  },
+  "unidade": "kVA",
+  "opcoes": {
+    "monofasica": [
+      {
+        "disjuntor_a": 16,
+        "kva": 3.52
+      },
+      {
+        "disjuntor_a": 20,
+        "kva": 4.4
+      },
+      {
+        "disjuntor_a": 25,
+        "kva": 5.5
+      },
+      {
+        "disjuntor_a": 32,
+        "kva": 7.04
+      },
+      {
+        "disjuntor_a": 40,
+        "kva": 8.8
+      }
+    ],
+    "bifasica": [
+      {
+        "disjuntor_a": 20,
+        "kva": 8.8
+      },
+      {
+        "disjuntor_a": 25,
+        "kva": 11.0
+      },
+      {
+        "disjuntor_a": 32,
+        "kva": 14.08
+      },
+      {
+        "disjuntor_a": 40,
+        "kva": 17.6
+      },
+      {
+        "disjuntor_a": 50,
+        "kva": 22.0
+      },
+      {
+        "disjuntor_a": 63,
+        "kva": 27.72
+      }
+    ],
+    "trifasica": [
+      {
+        "disjuntor_a": 25,
+        "kva": 16.45
+      },
+      {
+        "disjuntor_a": 32,
+        "kva": 21.06
+      },
+      {
+        "disjuntor_a": 40,
+        "kva": 26.33
+      },
+      {
+        "disjuntor_a": 50,
+        "kva": 32.91
+      },
+      {
+        "disjuntor_a": 63,
+        "kva": 41.46
+      },
+      {
+        "disjuntor_a": 80,
+        "kva": 52.65
+      },
+      {
+        "disjuntor_a": 100,
+        "kva": 65.82
+      }
+    ]
+  }
+}
